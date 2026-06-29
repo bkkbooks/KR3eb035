@@ -1,0 +1,459 @@
+canonical_identifier: bkk:krp/KR3eb035/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eb035/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 脈學輯要
+  identifiers:
+    krp: KR3eb035
+  tags:
+    kr-categories: KR3eb
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eb035.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eb035_000-jc.yaml, hash: 'sha256:91fed915b8141a4219b2cd3ae7738683000be14d0748398a3041bdfbed8fbd6d'}
+  - {seq: 1, filename: KR3eb035_001-jc.yaml, hash: 'sha256:c1b9364828c46ef4ddf6966a986361399cd59a13d82034ba9d776dc532f97756'}
+  - {seq: 2, filename: KR3eb035_002-jc.yaml, hash: 'sha256:750e9cb45e940d042c5bfade9f4dafc5f0b6f0df7e85fe7b3b30585b7ced5f57'}
+  - {seq: 3, filename: KR3eb035_003-jc.yaml, hash: 'sha256:1662f7dbf9197a9cbcdd41364f0bed8aa8f54b96524dbd59c9e35a010bcb37bb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eb035_000-jc.markers.yaml, hash: 'sha256:5578a9bf4141a6efa5fe5420421ac1bdc663fce5b435c7cb73533cbd9b851d91'}
+  - {seq: 1, role: markers, filename: assets/KR3eb035_001-jc.markers.yaml, hash: 'sha256:86f931fdffb8a43d7448ef085f455159807731017e553b60dca3173dce7f8d06'}
+  - {seq: 2, role: markers, filename: assets/KR3eb035_002-jc.markers.yaml, hash: 'sha256:8628583ef3d8fb494b9ac5f0a44a6283e9954236e576528e73a569b8aea08525'}
+  - {seq: 3, role: markers, filename: assets/KR3eb035_003-jc.markers.yaml, hash: 'sha256:45a5ad9639ef1ed50c5608ac8da1435583f3ab46ba9080a2cd5c90ad70532e1f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eb035_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 551
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eb035_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 6567
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eb035_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 6567
+  label: 總說
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 13586
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d2
+    span:
+    - body
+    - 2
+    - 534
+  label: 浮
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d3
+    span:
+    - body
+    - 534
+    - 969
+  label: 芤
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d4
+    span:
+    - body
+    - 969
+    - 1253
+  label: 滑
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d5
+    span:
+    - body
+    - 1253
+    - 1742
+  label: 洪
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d6
+    span:
+    - body
+    - 1742
+    - 2428
+  label: 數附疾
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d7
+    span:
+    - body
+    - 2428
+    - 2951
+  label: 疾
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d8
+    span:
+    - body
+    - 2951
+    - 3776
+  label: 促
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d9
+    span:
+    - body
+    - 3776
+    - 4229
+  label: 弦
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d10
+    span:
+    - body
+    - 4229
+    - 4648
+  label: 緊
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d11
+    span:
+    - body
+    - 4648
+    - 5174
+  label: 沉
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d12
+    span:
+    - body
+    - 5174
+    - 5693
+  label: 伏
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d13
+    span:
+    - body
+    - 5693
+    - 5881
+  label: 革
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d14
+    span:
+    - body
+    - 5881
+    - 6167
+  label: 牢
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d15
+    span:
+    - body
+    - 6167
+    - 6487
+  label: 實
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d16
+    span:
+    - body
+    - 6487
+    - 6794
+  label: 微
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d17
+    span:
+    - body
+    - 6794
+    - 7681
+  label: 澀
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d18
+    span:
+    - body
+    - 7681
+    - 8088
+  label: 細一曰小
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d19
+    span:
+    - body
+    - 8088
+    - 8427
+  label: 軟
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d20
+    span:
+    - body
+    - 8427
+    - 8611
+  label: 弱
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d21
+    span:
+    - body
+    - 8611
+    - 9030
+  label: 虛
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d22
+    span:
+    - body
+    - 9030
+    - 9250
+  label: 散
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d23
+    span:
+    - body
+    - 9250
+    - 9641
+  label: 緩
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d24
+    span:
+    - body
+    - 9641
+    - 10207
+  label: 遲
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d25
+    span:
+    - body
+    - 10207
+    - 11065
+  label: 結
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d26
+    span:
+    - body
+    - 11065
+    - 12250
+  label: 代
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d27
+    span:
+    - body
+    - 12250
+    - 12708
+  label: 動
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d28
+    span:
+    - body
+    - 12708
+    - 13126
+  label: 長
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eb035_jc_002-d4d29
+    span:
+    - body
+    - 13126
+    - 13586
+  label: 短
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 2750
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5d2
+    span:
+    - body
+    - 2
+    - 1013
+  label: 婦人
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5d3
+    span:
+    - body
+    - 1013
+    - 1678
+  label: 小兒
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5d4
+    span:
+    - body
+    - 1678
+    - 2750
+  label: 怪脈
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5.d4d2
+    span:
+    - body
+    - 1680
+    - 1735
+  label: 彈石
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5.d4d3
+    span:
+    - body
+    - 1735
+    - 1772
+  label: 解索
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5.d4d4
+    span:
+    - body
+    - 1772
+    - 1849
+  label: 雀啄
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5.d4d5
+    span:
+    - body
+    - 1849
+    - 1944
+  label: 屋漏
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5.d4d6
+    span:
+    - body
+    - 1944
+    - 2064
+  label: 蝦游
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5.d4d7
+    span:
+    - body
+    - 2064
+    - 2162
+  label: 魚翔
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb035_jc_003-d5.d4d8
+    span:
+    - body
+    - 2162
+    - 2750
+  label: 釜沸
+  type: section
+  level: 3
+hash: sha256:aca13549c71ccef92244abf7d38e418a69942f0f5c22e531009e509f57b03a04
